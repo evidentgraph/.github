@@ -44,7 +44,7 @@ Before approving a production change, software and platform teams must answer th
 
 ### Experimente na Prática | Interactive Demos
 
-Explore nossa demonstração pública em **[evidentgraph.vercel.app](https://www.google.com/url?sa=E&source=gmail&q=https://evidentgraph.vercel.app)** através de três cenários guiados:
+Explore nossa demonstração pública em **[evidentgraph.vercel.app](https://evidentgraph.vercel.app/)** através de três cenários guiados:
 
 | Experiência | O que você investiga |
 | --- | --- |
@@ -66,8 +66,6 @@ Explore nossa demonstração pública em **[evidentgraph.vercel.app](https://www
 Iniciativa de pesquisa aplicada e desenvolvimento de produto originada na **Residência em TIC (SiDi)**, focada em transformar engenharia de plataforma, governança de APIs e observabilidade de agentes de IA em processos verificáveis e auditáveis.
 
 > **Quer colaborar, testar ou discutir arquitetura?**
-> Acesse o [repositório principal](https://github.com/evidentgraph/evidentgraph.github.io), explore os casos na demo ou abra uma [Issue](https://www.google.com/search?q=https://github.com/evidentgraph/evidentgraph.github.io/issues).
+> Acesse o [repositório principal](https://github.com/evidentgraph/evidentgraph.github.io), explore os casos na demo ou abra uma [Issue](https://github.com/evidentgraph/evidentgraph.github.io/issues).
+> 
 
-```
-
-```
